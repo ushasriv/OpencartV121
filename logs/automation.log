@@ -1,0 +1,30 @@
+2025-11-19 10:39:43 DEBUG TestNG:82 - suiteXmlPath: "C:\Workspace\Automation\OpencartV121\master.xml"
+2025-11-19 10:39:47 INFO  TC_001_AccountRegistrationTest:16 - ***Starting TC_001_AccountRegistrationTest
+2025-11-19 10:39:47 INFO  TC_001_AccountRegistrationTest:23 - Clicked on My Account
+2025-11-19 10:39:48 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register
+2025-11-19 10:39:48 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details..
+2025-11-19 10:39:48 INFO  TC_001_AccountRegistrationTest:46 - Validating expected message
+2025-11-19 10:39:49 INFO  TC_001_AccountRegistrationTest:65 - Finished
+2025-11-19 10:39:51 INFO  TC_002_LoginTest:17 - *** Starting TC_002_LoginTest***
+2025-11-19 10:39:51 DEBUG TC_002_LoginTest:18 - Capturing Application Debug Logs
+2025-11-19 10:39:53 INFO  TC_002_LoginTest:46 - Finished TC_002_LoginTest
+2025-11-19 11:00:06 DEBUG TestNG:82 - suiteXmlPath: "C:\Workspace\Automation\OpencartV121\master.xml"
+2025-11-19 11:00:09 INFO  TC_001_AccountRegistrationTest:16 - ***Starting TC_001_AccountRegistrationTest
+2025-11-19 11:00:09 INFO  TC_001_AccountRegistrationTest:23 - Clicked on My Account
+2025-11-19 11:00:10 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register
+2025-11-19 11:00:10 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details..
+2025-11-19 11:00:11 INFO  TC_001_AccountRegistrationTest:46 - Validating expected message
+2025-11-19 11:00:11 INFO  TC_001_AccountRegistrationTest:65 - Finished
+2025-11-19 11:00:13 INFO  TC_002_LoginTest:17 - *** Starting TC_002_LoginTest***
+2025-11-19 11:00:13 DEBUG TC_002_LoginTest:18 - Capturing Application Debug Logs
+2025-11-19 11:00:15 INFO  TC_002_LoginTest:46 - Finished TC_002_LoginTest
+2025-11-19 11:01:04 DEBUG TestNG:82 - suiteXmlPath: "C:\Workspace\Automation\OpencartV121\master.xml"
+2025-11-19 11:01:07 INFO  TC_001_AccountRegistrationTest:16 - ***Starting TC_001_AccountRegistrationTest
+2025-11-19 11:01:07 INFO  TC_001_AccountRegistrationTest:23 - Clicked on My Account
+2025-11-19 11:01:07 INFO  TC_001_AccountRegistrationTest:26 - Clicked on Register
+2025-11-19 11:01:07 INFO  TC_001_AccountRegistrationTest:31 - Providing customer details..
+2025-11-19 11:01:09 INFO  TC_001_AccountRegistrationTest:46 - Validating expected message
+2025-11-19 11:01:09 INFO  TC_001_AccountRegistrationTest:65 - Finished
+2025-11-19 11:01:10 INFO  TC_002_LoginTest:17 - *** Starting TC_002_LoginTest***
+2025-11-19 11:01:10 DEBUG TC_002_LoginTest:18 - Capturing Application Debug Logs
+2025-11-19 11:01:12 INFO  TC_002_LoginTest:46 - Finished TC_002_LoginTest
