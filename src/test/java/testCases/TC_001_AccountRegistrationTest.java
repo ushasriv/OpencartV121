@@ -43,7 +43,7 @@ public class TC_001_AccountRegistrationTest extends BaseClass{
 			regPage.setPrivacyPolicy();
 			regPage.clickContinue();
 			
-			logger.info("Validating expected message");
+			logger.info("Validate expected message");
 			String confmsg = regPage.getConfirmationMsg();
 			if(confmsg.equals("Your Account Has Been Created!"))
 			{
